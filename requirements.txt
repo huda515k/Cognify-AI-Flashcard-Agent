@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.0
+pyjwt
+httpx
+PyYAML
+pytest
+requests
+aiosqlite
+google-generativeai
+dotenv
+# Cognify Agent Dependencies
+pydantic-settings
+sqlalchemy
+langgraph>=0.2.0
+langchain>=0.3.0,<1.0.0
+langchain-core>=0.3.72,<0.4.0
+langchain-google-genai>=2.0.0
+# langchain-ollama>=0.1.0  # Optional - install separately if using Ollama
+numpy
+
